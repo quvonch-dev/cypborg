@@ -1,0 +1,415 @@
+/* ASOSIY STIL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #1f2122;
+  color: #fff;
+  padding-top: 20px;
+}
+
+.konteyner {
+  width: 85%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* NAVBAR DIZAYNI */
+.sayt-headeri {
+  background-color: #27292a;
+  border-radius: 50px;
+  margin-bottom: 30px;
+  padding: 15px 0;
+}
+
+.navigatsiya {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  position: relative;
+}
+
+.logotip img {
+  width: 160px;
+}
+
+.qidiruv-blok {
+  flex: 1;
+  margin: 0 30px;
+  max-width: 300px;
+}
+
+.qidiruv-blok form {
+  position: relative;
+}
+
+.qidiruv-blok i {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #666;
+}
+
+.qidiruv-blok input {
+  width: 100%;
+  border: none;
+  background-color: #1f2122;
+  padding: 12px 15px 12px 45px;
+  border-radius: 30px;
+  color: #666;
+  outline: none;
+}
+
+.menyu {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menyu li a {
+  text-decoration: none;
+  color: #666;
+  font-size: 14px;
+  padding: 10px 15px;
+  transition: 0.3s;
+}
+
+.menyu li a.aktiv,
+.menyu li a:hover {
+  color: #e75e8d;
+}
+
+.profil-tugmasi {
+  background-color: #1f2122;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff !important;
+}
+
+.profil-tugmasi img {
+  width: 30px;
+  border-radius: 50%;
+}
+
+/* BURGER MENU (YASHIRIN) */
+#menu-toggle,
+.burger-tugmasi {
+  display: none;
+}
+
+/* ASOSIY CONTENT */
+.asosiy-maydon {
+  background-color: #27292a;
+  border-radius: 25px;
+  padding: 60px;
+  margin-bottom: 50px;
+}
+
+.banner-qismi {
+  background: url('https://templatemo.com/templates/templatemo_579_cyborg_gaming/assets/images/banner-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 80px 60px;
+  border-radius: 25px;
+  margin-bottom: 50px;
+}
+
+.banner-matn h4 {
+  font-size: 45px;
+  text-transform: uppercase;
+  max-width: 400px;
+  margin: 20px 0;
+}
+
+.banner-matn em {
+  color: #e75e8d;
+  font-style: normal;
+}
+
+.pushti-btn {
+  background-color: #e75e8d;
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.pushti-btn:hover {
+  background-color: #fff;
+  color: #e75e8d;
+}
+
+/* POPULAR GAMES GRID */
+.sarlavha-bloki h4 {
+  font-size: 34px;
+  margin-bottom: 30px;
+}
+
+.sarlavha-bloki span {
+  color: #e75e8d;
+  text-decoration: underline;
+}
+
+.oyinlar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.oyin-karta {
+  background-color: #1f2122;
+  padding: 25px 15px;
+  border-radius: 23px;
+}
+
+.oyin-karta img {
+  width: 100%;
+  border-radius: 23px;
+  margin-bottom: 20px;
+}
+
+.karta-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.karta-info h5 {
+  font-size: 15px;
+}
+
+.karta-info span {
+  color: #666;
+  font-weight: 400;
+}
+
+.karta-info ul {
+  list-style: none;
+  text-align: right;
+}
+
+.karta-info i {
+  color: #e75e8d;
+  margin-right: 3px;
+}
+
+.markaziy-tugma {
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* LIBRARY SECTION */
+.kutubxona-bolimi {
+  margin-top: 50px;
+  background-color: #1f2122;
+  padding: 30px;
+  border-radius: 23px;
+}
+
+.kutubxona-qator {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #333;
+  padding: 20px 0;
+}
+
+.kutubxona-qator img {
+  width: 80px;
+  border-radius: 20px;
+}
+
+.lib-item h5 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.lib-item span {
+  color: #666;
+  font-size: 14px;
+}
+
+.oq-btn {
+  border: 1px solid #666;
+  color: #666;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.sayt-footeri {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.sayt-footeri a {
+  color: #e75e8d;
+  text-decoration: none;
+}
+
+
+
+
+
+@media (max-width: 1200px) {
+  .oyinlar-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .konteyner {
+    width: 90%;
+  }
+}
+
+@media (max-width: 991px) {
+  .navigatsiya {
+    padding: 0 20px;
+  }
+
+  .burger-tugmasi {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+  }
+
+  .burger-tugmasi span {
+    width: 25px;
+    height: 3px;
+    background-color: #fff;
+    transition: 0.1s;
+  }
+
+  .menyu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #27292a;
+    flex-direction: column;
+    padding: 20px;
+    display: none;
+    z-index: 100;
+  }
+
+  #menu-toggle:checked~.menyu {
+    display: flex;
+  }
+
+  .qidiruv-blok {
+    display: none;
+  }
+
+  .oyinlar-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .kutubxona-qator {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 757px) {
+  .asosiy-maydon {
+    padding: 30px 15px;
+  }
+
+  .banner-qismi {
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .banner-matn h4 {
+    font-size: 26px;
+    margin: 15px auto;
+  }
+
+  .oyinlar-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sarlavha-bloki h4 {
+    font-size: 24px;
+    text-align: center;
+  }
+}
+
+
+
+
+
+@media (max-width: 768px) {
+    .sayt-headeri {
+        background-color: #fff !important;
+        border-radius: 0;
+        margin-top: 0;
+        position: relative;
+        z-index: 1000;
+    }
+
+    .menyu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #fff;
+        display: flex;
+        flex-direction: column;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s ease-in-out;
+        box-shadow: 0px 10px 15px rgba(0,0,0,0.1);
+        padding: 0;
+        list-style: none;
+    }
+
+    #menu-toggle:checked ~ .menyu {
+        max-height: 400px;
+    }
+
+    .menyu li {
+        width: 100%;
+        border-bottom: 1px solid #f1f1f1;
+    }
+
+    .menyu li a {
+        display: block;
+        padding: 15px 0;
+        text-align: center;
+        color: #666;
+        font-weight: 500;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .menyu li:last-child,
+    .menyu li a.profil-tugmasi {
+        display: none !important;
+    }
+
+    .menyu li a.aktiv,
+    .menyu li a:hover {
+        color: #ec6090 !important;
+    }
+    .burger-tugmasi span {
+        background-color: #ec6090 !important;
+        width: 25px;
+        height: 3px;
+        display: block;
+        margin-bottom: 5px;
+    }
+}
